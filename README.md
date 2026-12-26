@@ -96,6 +96,7 @@ Docs/
 ├── UISystem.md                        # Màn hình, pause, settings, fade, subtitle
 ├── FlagsInventory.md                  # Flag, inventory, pickup, đèn pin
 ├── AudioSystem.md                     # Cue, ambience, audio state, bước chân, radio
+├── DoorSystem.md                      # Cửa: khoá, chìa, hé, script
 └── DevelopmentPlan.md                 # Kế hoạch phát triển theo branch
 ```
 
@@ -245,4 +246,4 @@ Trước khi tạo pull request, tối thiểu: Console không có compile error
 
 ---
 
-Tài liệu theo hệ thống: [Dependency Injection](Docs/DependencyInjection.md) · [Scene Flow](Docs/SceneFlow.md) · [Player System](Docs/PlayerSystem.md) · [Interaction System](Docs/InteractionSystem.md) · [UI System](Docs/UISystem.md) · [Flags & Inventory](Docs/FlagsInventory.md) · [Audio System](Docs/AudioSystem.md)
+Tài liệu theo hệ thống: [Dependency Injection](Docs/DependencyInjection.md) · [Scene Flow](Docs/SceneFlow.md) · [Player System](Docs/PlayerSystem.md) · [Interaction System](Docs/InteractionSystem.md) · [UI System](Docs/UISystem.md) · [Flags & Inventory](Docs/FlagsInventory.md) · [Audio System](Docs/AudioSystem.md) · [Door System](Docs/DoorSystem.md)
